@@ -72,7 +72,7 @@ python src/main.py Patrick Mahomes --compare Josh Allen
 - [ ] Simple GUI in Java that allows selection of QB’s.
 
 ## Demo
-[Video Walkthrough] (https://www.youtube.com/watch?v=_wd854dRmbs)
+[Video Walkthrough](https://www.youtube.com/watch?v=_wd854dRmbs)
 
 ## Author
 
